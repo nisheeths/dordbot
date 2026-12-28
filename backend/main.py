@@ -1,12 +1,12 @@
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+import os
 from pathlib import Path
-from joblib import load
 
 from backend.models.schemas import CfpRequest, AnalyzeResponse, RecommendRequest, RecommendResponse
 from backend.services.decompose import decompose_cfp
 from backend.services.vector_store import FaissStore
-from backend.services.embed import TfidfEmbedder
+from backend.services.embed import TfidfEmbedder, SemanticEmbedder, load_embedder
 from backend.services.pdf_text import extract_pdf_text, persist_cfp_text
 
 
@@ -20,26 +20,38 @@ app.add_middleware(
 )
 
 DATA_DIR = Path("backend/data")
-INDEX_DIR = DATA_DIR
-VECTORIZER_PATH = DATA_DIR / "tfidf_vectorizer.joblib"
+# Which saved index to search:
+#   1. DORDBOT_INDEX_DIR if it is set (for example the old word-counting index, to compare)
+#   2. otherwise the meaning (semantic) index in backend/data_semantic, if it has been built
+#   3. otherwise the original word-counting index in backend/data
+SEMANTIC_DIR = Path("backend/data_semantic")
+_env_dir = os.environ.get("DORDBOT_INDEX_DIR")
+if _env_dir:
+    INDEX_DIR = Path(_env_dir)
+elif (SEMANTIC_DIR / "embedder.json").exists():
+    INDEX_DIR = SEMANTIC_DIR
+else:
+    INDEX_DIR = DATA_DIR
 CACHE_DIR = DATA_DIR / "cfp_cache"
 
 store = FaissStore()
-embedder = TfidfEmbedder()
+embedder = TfidfEmbedder()  # placeholder; replaced at startup by the one named in the label
 
 
 @app.on_event("startup")
 def startup_event():
+    global embedder
     INDEX_DIR.mkdir(parents=True, exist_ok=True)
     store.load(str(INDEX_DIR))
-    if VECTORIZER_PATH.exists():
-        vec = load(str(VECTORIZER_PATH))
-        embedder.vectorizer = vec
+    embedder = load_embedder(INDEX_DIR)  # same number maker that built the index
+    if isinstance(embedder, SemanticEmbedder):
+        embedder.encode(["warm up"])  # load the model now, so a problem shows at startup
+    print("DordBot search ready:", type(embedder).__name__, "| index:", INDEX_DIR)
 
 
 @app.get("/healthz")
 def healthz():
-    return {"ok": True, "indexed": len(store.metadata)}
+    return {"ok": True, "indexed": len(store.metadata), "embedder": type(embedder).__name__}
 
 
 @app.post("/cfp/analyze", response_model=AnalyzeResponse)

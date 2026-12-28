@@ -66,3 +66,26 @@ Score the search against the answer keys (`backend/data/search_tests.json` and `
     .venv/bin/python -m backend.scripts.evaluate_search --data-dir backend/data_semantic
 
 A match below `min_similarity` (default 0.25) is dropped, so a CfP nobody fits gets "No strong match found".
+
+## Richer profiles from papers (DBLP + OpenAlex)
+
+Each faculty profile can be extended with the titles of the person's recent papers.
+Run these from the project folder, in this order:
+
+1. Get a free OpenAlex key at https://openalex.org/settings/api (needs an email address; click the link they send).
+   The key is typed at a hidden prompt and kept in memory only. It is never written to a file.
+2. Fetch papers (DBLP through api.dblp.org, plus OpenAlex):
+   `.venv/bin/python -m backend.scripts.fetch_publications --ask-key`
+   Try a few people first with `--only urbi-chatterjee,amey-karkare`. Raw replies are cached in
+   `backend/data/publications_cache/` (not committed), so a second run sends no new requests.
+   A person is only matched with proof (same homepage, IIT Kanpur affiliation, or faculty co-authors).
+   Unclear cases go to `backend/data/publications_review.md`. Manual decisions are recorded in
+   `backend/data/publications_overrides.json`.
+3. Build the profiles: `.venv/bin/python -m backend.scripts.build_enriched_profiles`
+   (writes `backend/data/employees.enriched.json`; `employees.clean.json` is not changed).
+4. Build the index: `.venv/bin/python -m backend.scripts.build_enriched_index`
+   (writes `backend/data_enriched/`, 85% topics + 15% average of the paper titles).
+5. Use it: `DORDBOT_INDEX_DIR=backend/data_enriched uvicorn backend.main:app`
+   The default index is unchanged.
+6. Test it: `.venv/bin/python -m backend.scripts.evaluate_hidden_papers` (hides each person's 3 newest
+   papers and searches for them; a check stops the run if any hidden title is left in a profile).

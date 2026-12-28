@@ -11,3 +11,6 @@ backend/data_clean_tfidf/
 
 # PDFs the app has read
 backend/data/cfp_cache/
+
+# raw replies from DBLP / OpenAlex (rebuild with fetch_publications.py)
+backend/data/publications_cache/

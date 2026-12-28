@@ -1,0 +1,13 @@
+{
+  "_note": "Decisions made by hand for people the scripts could not match with proof. Read by build_enriched_profiles.py. Confirmed by Rehan on 2026-12-28.",
+  "pritam-choudhury": {
+    "dblp_pid": "241/9426",
+    "reason": "Only DBLP author with this name; all 9 papers are dependent types / dependency analysis, matching the profile (programming languages; type theory)."
+  },
+  "gunjan-kumar": {
+    "dblp_pid": "127/7421",
+    "keep_if_coauthor_in": ["yash pote", "jonathan scarlett", "diptarka chakraborty", "sourav chakraborty",
+                            "kuldeep s meel", "umang bhaskar", "yeshwant pandit"],
+    "reason": "The DBLP record mixes two people. Keep only papers with the distribution-testing / algorithms co-authors; drop the unrelated social-media and village-project papers."
+  }
+}

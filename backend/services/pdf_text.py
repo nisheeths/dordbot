@@ -15,15 +15,52 @@ class PdfTextResult:
     sha256: str
 
 
+# A line that starts a list item: "-", "*", a bullet symbol, or "1." / "2)"
+_BULLET_RE = re.compile(r"^(?:[-*\u2022\u25aa\u25cf\u25e6\u2023\u00b7\u2219\uf0b7\uf0a7]|\d{1,2}[.)])(?:\s+|$)")
+
+
 def _normalize_text(s: str) -> str:
-    s = s.replace('\ufb01', 'fi').replace('\ufb02', 'fl')
+    """Clean PDF text but KEEP the structure: paragraphs and list items stay separate.
+
+    Lines inside one paragraph are joined with a space. A blank line ends a paragraph.
+    A line that starts with a bullet or a number starts a new item. Items are written
+    out separated by a blank line, which is what decompose_cfp splits on.
+    """
+    s = s.replace('\ufb01', 'fi').replace('\ufb02', 'fl').replace('\r', '')
     # de-hyphenate common line breaks: e.g., algo-\n rithm -> algorithm
     s = re.sub(r"(\w+)-\n(\w+)", r"\1\2", s)
-    # collapse line breaks within paragraphs but keep double newlines
-    s = re.sub(r"([^\n])\n(?!\n)", r"\1 ", s)
-    # collapse whitespace
-    s = re.sub(r"\s+", " ", s)
-    return s.strip()
+
+    blocks: list = []   # finished paragraphs and list items
+    cur: list = []      # lines of the paragraph being built
+    pending = ""        # a bullet symbol that sat alone on its line
+
+    def flush():
+        if cur:
+            blocks.append(" ".join(cur))
+            cur.clear()
+
+    for raw in s.split("\n"):
+        line = re.sub(r"[ \t\u00a0]+", " ", raw).strip()
+        line = re.sub(r"^[\u25aa\u25cf\u25e6\u2023\u00b7\u2219\uf0b7\uf0a7]", "\u2022", line)  # all bullet symbols -> •
+        if not line:
+            flush()
+            continue
+        if pending:                      # the bullet symbol and its text were on separate lines
+            flush()
+            cur.append(pending + " " + line)
+            pending = ""
+            continue
+        m = _BULLET_RE.match(line)
+        if m:
+            flush()
+            if line[m.end():].strip():   # bullet followed by text on the same line
+                cur.append(line)
+            else:                        # bullet alone: the text comes on the next line
+                pending = line.strip()
+        else:
+            cur.append(line)
+    flush()
+    return "\n\n".join(blocks).strip()
 
 
 def _extract_with_pymupdf(data: bytes) -> Optional[Dict]:
@@ -37,8 +74,13 @@ def _extract_with_pymupdf(data: bytes) -> Optional[Dict]:
         return None
     texts = []
     for page in doc:
-        # Use page.get_text("text") for simple text flow; "blocks" could be used for layout-aware extraction
-        t = page.get_text("text") or ""
+        # "blocks" gives paragraph-sized chunks in reading order. Joining them with a blank
+        # line keeps the paragraph and list structure that plain "text" mode loses.
+        blocks = page.get_text("blocks", sort=True) or []
+        t = "\n\n".join(
+            (b[4] or "").strip() for b in blocks
+            if len(b) > 6 and b[6] == 0 and (b[4] or "").strip()
+        )
         texts.append(t)
     full = "\n\n".join(texts)
     return {"text": full, "pages": len(doc)}

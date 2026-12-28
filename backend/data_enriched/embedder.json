@@ -1,0 +1,6 @@
+{
+  "type": "semantic",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "profile": "topics + paper titles",
+  "topic_weight": 0.85
+}

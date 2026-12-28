@@ -15,3 +15,4 @@ requests-cache>=1.2,<2
 tenacity>=8.2,<9
 pymupdf>=1.24,<1.26
 pdfminer.six>=20220524
+sentence-transformers>=3.0,<6

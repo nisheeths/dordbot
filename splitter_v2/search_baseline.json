@@ -1,0 +1,3134 @@
+{
+ "backend/data_semantic | backend/data/search_tests.json | 1": {
+  "elements": [
+   [
+    "post quantum cryptography",
+    [
+     "post quantum cryptography",
+     "post quantum",
+     "quantum cryptography",
+     "post",
+     "cryptography",
+     "quantum"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Anshu Yadav",
+     "0.840266227722168",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.8210175633430481",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.8202729821205139",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Anshu Yadav",
+     "0.840266227722168",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.8210175633430481",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.8202729821205139",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 2": {
+  "elements": [
+   [
+    "joint analysis of confidential records without disclosure",
+    [
+     "joint analysis",
+     "records without disclosure",
+     "analysis of confidential",
+     "confidential records",
+     "joint",
+     "disclosure",
+     "analysis",
+     "confidential"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.523488461971283",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.34644630551338196",
+     "Faculty"
+    ],
+    [
+     "Anshu Yadav",
+     "0.29762256145477295",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.523488461971283",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.34644630551338196",
+     "Faculty"
+    ],
+    [
+     "Anshu Yadav",
+     "0.29762256145477295",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 3": {
+  "elements": [
+   [
+    "natural language processing for Indian languages",
+    [
+     "natural language processing",
+     "processing for Indian",
+     "Indian languages",
+     "natural language",
+     "language processing",
+     "Indian",
+     "natural",
+     "processing"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Arnab Bhattacharya",
+     "0.46290019154548645",
+     "Faculty"
+    ],
+    [
+     "Pritam Choudhury",
+     "0.44201651215553284",
+     "Faculty"
+    ],
+    [
+     "Ashutosh Modi",
+     "0.3982835114002228",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Arnab Bhattacharya",
+     "0.46290019154548645",
+     "Faculty"
+    ],
+    [
+     "Pritam Choudhury",
+     "0.44201651215553284",
+     "Faculty"
+    ],
+    [
+     "Ashutosh Modi",
+     "0.3982835114002228",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 4": {
+  "elements": [
+   [
+    "trojan-resilient and tamper-proof silicon",
+    [
+     "trojan-resilient and tamper-proof",
+     "tamper-proof silicon",
+     "trojan-resilient",
+     "silicon",
+     "tamper-proof"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Urbi Chatterjee",
+     "0.5864690542221069",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.4035084843635559",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.2853314280509949",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Urbi Chatterjee",
+     "0.5864690542221069",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.4035084843635559",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.2853314280509949",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 5": {
+  "elements": [
+   [
+    "high performance computing for scientific workloads",
+    [
+     "high performance computing",
+     "high performance",
+     "scientific workloads",
+     "performance computing",
+     "computing for scientific",
+     "high",
+     "workloads",
+     "performance"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Preeti Malakar",
+     "0.6412720680236816",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5327842235565186",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.4833977222442627",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Preeti Malakar",
+     "0.6412720680236816",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5327842235565186",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.4833977222442627",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 6": {
+  "elements": [
+   [
+    "provably correct controllers for autonomous vehicles",
+    [
+     "provably correct controllers",
+     "provably correct",
+     "autonomous vehicles",
+     "correct controllers",
+     "controllers for autonomous",
+     "provably",
+     "vehicles",
+     "correct"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Indranil Saha",
+     "0.4478646516799927",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.29804426431655884",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.24407969415187836",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Indranil Saha",
+     "0.4478646516799927",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.29804426431655884",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 7": {
+  "elements": [
+   [
+    "helping non-programmers automate spreadsheet tasks",
+    [
+     "helping non-programmers automate",
+     "automate spreadsheet tasks",
+     "non-programmers automate spreadsheet",
+     "helping non-programmers",
+     "spreadsheet tasks",
+     "non-programmers automate",
+     "automate spreadsheet",
+     "helping"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sruti Srinivasa Ragavan",
+     "0.36260923743247986",
+     "Faculty"
+    ],
+    [
+     "Subhajit Roy",
+     "0.24776992201805115",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.24249032139778137",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sruti Srinivasa Ragavan",
+     "0.36260923743247986",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 8": {
+  "elements": [
+   [
+    "soil chemistry and fertiliser use on farms",
+    [
+     "soil chemistry",
+     "chemistry and fertiliser",
+     "soil",
+     "farms",
+     "chemistry",
+     "fertiliser"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.1558377891778946",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.12466014921665192",
+     "Faculty"
+    ],
+    [
+     "Debadatta Mishra",
+     "0.1194172203540802",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 9": {
+  "elements": [
+   [
+    "reinforcement learning and differential privacy",
+    [
+     "reinforcement learning",
+     "differential privacy",
+     "learning and differential",
+     "reinforcement",
+     "privacy",
+     "learning",
+     "differential"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sayak Ray Chowdhury",
+     "0.6349244117736816",
+     "Faculty"
+    ],
+    [
+     "Adithya Vadapalli",
+     "0.5167908668518066",
+     "Faculty"
+    ],
+    [
+     "Surender Baswana",
+     "0.32374307513237",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sayak Ray Chowdhury",
+     "0.6349244117736816",
+     "Faculty"
+    ],
+    [
+     "Adithya Vadapalli",
+     "0.5167908668518066",
+     "Faculty"
+    ],
+    [
+     "Surender Baswana",
+     "0.32374307513237",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 10": {
+  "elements": [
+   [
+    "making decisions by trial and error while keeping personal data private",
+    [
+     "personal data private",
+     "keeping personal data",
+     "making decisions",
+     "data private",
+     "decisions by trial",
+     "trial and error",
+     "error while keeping",
+     "keeping personal"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.47469574213027954",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.36344143748283386",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.2401769757270813",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.47469574213027954",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.36344143748283386",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 11": {
+  "elements": [
+   [
+    "computational biology and bioinformatics",
+    [
+     "computational biology",
+     "biology and bioinformatics",
+     "computational",
+     "bioinformatics",
+     "biology"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Hamim Zafar",
+     "0.8674486875534058",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.4176403284072876",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.4075578451156616",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Hamim Zafar",
+     "0.8674486875534058",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.4176403284072876",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.4075578451156616",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 12": {
+  "elements": [
+   [
+    "analysing genetic data with statistical models",
+    [
+     "analysing genetic data",
+     "analysing genetic",
+     "statistical models",
+     "genetic data",
+     "data with statistical",
+     "analysing",
+     "models",
+     "genetic"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Hamim Zafar",
+     "0.3535846173763275",
+     "Faculty"
+    ],
+    [
+     "Piyush Rai",
+     "0.31202417612075806",
+     "Faculty"
+    ],
+    [
+     "Gunjan Kumar",
+     "0.2608848810195923",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Hamim Zafar",
+     "0.3535846173763275",
+     "Faculty"
+    ],
+    [
+     "Piyush Rai",
+     "0.31202417612075806",
+     "Faculty"
+    ],
+    [
+     "Gunjan Kumar",
+     "0.2608848810195923",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 13": {
+  "elements": [
+   [
+    "game theory and temporal logics",
+    [
+     "game theory",
+     "temporal logics",
+     "theory and temporal",
+     "game",
+     "logics",
+     "theory",
+     "temporal"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sunil Simon",
+     "0.8248617649078369",
+     "Faculty"
+    ],
+    [
+     "Anil Seth",
+     "0.4809480905532837",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.33564049005508423",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sunil Simon",
+     "0.8248617649078369",
+     "Faculty"
+    ],
+    [
+     "Anil Seth",
+     "0.4809480905532837",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.33564049005508423",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 14": {
+  "elements": [
+   [
+    "reasoning about the strategic behaviour of independent agents",
+    [
+     "independent agents",
+     "strategic behaviour",
+     "behaviour of independent",
+     "reasoning",
+     "agents",
+     "strategic",
+     "behaviour",
+     "independent"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sunil Simon",
+     "0.42025110125541687",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.32582294940948486",
+     "Faculty"
+    ],
+    [
+     "Anil Seth",
+     "0.21404734253883362",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sunil Simon",
+     "0.42025110125541687",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.32582294940948486",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 15": {
+  "elements": [
+   [
+    "graph algorithms and dynamic algorithms",
+    [
+     "graph algorithms",
+     "dynamic algorithms",
+     "graph",
+     "algorithms and dynamic",
+     "algorithms",
+     "dynamic"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Surender Baswana",
+     "0.8766278028488159",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.5340598225593567",
+     "Faculty"
+    ],
+    [
+     "Raghunath Tewari",
+     "0.44778692722320557",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Surender Baswana",
+     "0.8766278028488159",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.5340598225593567",
+     "Faculty"
+    ],
+    [
+     "Raghunath Tewari",
+     "0.44778692722320557",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 16": {
+  "elements": [
+   [
+    "efficient methods for network problems that keep changing over time",
+    [
+     "efficient methods",
+     "changing over time",
+     "methods for network",
+     "network problems",
+     "efficient",
+     "time",
+     "methods",
+     "network"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Surender Baswana",
+     "0.433540940284729",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.3126508891582489",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.3075438141822815",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Surender Baswana",
+     "0.433540940284729",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.3126508891582489",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.3075438141822815",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 17": {
+  "elements": [
+   [
+    "tracking air pollution with low-cost sensors",
+    [
+     "tracking air pollution",
+     "tracking air",
+     "low-cost sensors",
+     "air pollution",
+     "pollution with low-cost",
+     "tracking",
+     "sensors",
+     "air"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sumit Ganguly",
+     "0.2558842897415161",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.25094902515411377",
+     "Faculty"
+    ],
+    [
+     "Amitangshu Pal",
+     "0.2465238869190216",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sumit Ganguly",
+     "0.2558842897415161",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.25094902515411377",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 18": {
+  "elements": [
+   [
+    "how processors store and fetch data faster",
+    [
+     "fetch data faster",
+     "data faster",
+     "processors store",
+     "store and fetch",
+     "fetch data",
+     "faster",
+     "processors",
+     "store"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Mainak Chaudhuri",
+     "0.5284245014190674",
+     "Faculty"
+    ],
+    [
+     "Preeti Malakar",
+     "0.38791364431381226",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.37228453159332275",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Mainak Chaudhuri",
+     "0.5284245014190674",
+     "Faculty"
+    ],
+    [
+     "Preeti Malakar",
+     "0.38791364431381226",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.37228453159332275",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 19": {
+  "elements": [
+   [
+    "medieval poetry analysis",
+    [
+     "medieval poetry analysis",
+     "medieval poetry",
+     "poetry analysis",
+     "medieval",
+     "analysis",
+     "poetry"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sumit Ganguly",
+     "0.234329491853714",
+     "Faculty"
+    ],
+    [
+     "Surender Baswana",
+     "0.2012031078338623",
+     "Faculty"
+    ],
+    [
+     "Amey Karkare",
+     "0.15625323355197906",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_semantic | backend/data/search_tests.json | 20": {
+  "elements": [
+   [
+    "ancient Roman architecture and urban planning",
+    [
+     "ancient Roman architecture",
+     "ancient Roman",
+     "Roman architecture",
+     "urban planning",
+     "architecture and urban",
+     "Roman",
+     "ancient",
+     "planning"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.24396012723445892",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.21558843553066254",
+     "Faculty"
+    ],
+    [
+     "Amey Karkare",
+     "0.2114635556936264",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 21": {
+  "elements": [
+   [
+    "compilers and static program analysis",
+    [
+     "static program analysis",
+     "compilers and static",
+     "program analysis",
+     "static program",
+     "compilers",
+     "analysis",
+     "static",
+     "program"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amey Karkare",
+     "0.6080663800239563",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5638415813446045",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.3808654844760895",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Amey Karkare",
+     "0.6080663800239563",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5638415813446045",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.3808654844760895",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 22": {
+  "elements": [
+   [
+    "making chatbots follow human values",
+    [
+     "making chatbots follow",
+     "chatbots follow human",
+     "making chatbots",
+     "chatbots follow",
+     "follow human",
+     "making",
+     "chatbots",
+     "follow"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Ashutosh Modi",
+     "0.31350842118263245",
+     "Faculty"
+    ],
+    [
+     "Nisheeth Srivastava",
+     "0.2447027564048767",
+     "Faculty"
+    ],
+    [
+     "Arnab Bhattacharya",
+     "0.2444467842578888",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Ashutosh Modi",
+     "0.31350842118263245",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 23": {
+  "elements": [
+   [
+    "proving mathematically that software has no bugs",
+    [
+     "proving mathematically",
+     "mathematically that software",
+     "proving",
+     "bugs",
+     "mathematically",
+     "software"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Satyadev Nandakumar",
+     "0.33562368154525757",
+     "Faculty"
+    ],
+    [
+     "Nitin Saxena",
+     "0.330768346786499",
+     "Faculty"
+    ],
+    [
+     "Urbi Chatterjee",
+     "0.3259449303150177",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Satyadev Nandakumar",
+     "0.33562368154525757",
+     "Faculty"
+    ],
+    [
+     "Nitin Saxena",
+     "0.330768346786499",
+     "Faculty"
+    ],
+    [
+     "Urbi Chatterjee",
+     "0.3259449303150177",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 24": {
+  "elements": [
+   [
+    "running many virtual computers on a single machine",
+    [
+     "running many virtual",
+     "single machine",
+     "virtual computers",
+     "running",
+     "machine",
+     "virtual",
+     "computers",
+     "single"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Debadatta Mishra",
+     "0.49207842350006104",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.2985410988330841",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.2920445501804352",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Debadatta Mishra",
+     "0.49207842350006104",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.2985410988330841",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.2920445501804352",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 25": {
+  "elements": [
+   [
+    "connecting everyday objects in a city with low-power wireless links",
+    [
+     "connecting everyday objects",
+     "low-power wireless links",
+     "connecting everyday",
+     "wireless links",
+     "everyday objects",
+     "city with low-power",
+     "low-power wireless",
+     "connecting"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.3069937229156494",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.25899437069892883",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.20429974794387817",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.3069937229156494",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.25899437069892883",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 26": {
+  "elements": [
+   [
+    "showing large scientific datasets as pictures",
+    [
+     "showing large scientific",
+     "large scientific datasets",
+     "showing large",
+     "datasets as pictures",
+     "large scientific",
+     "scientific datasets",
+     "showing",
+     "pictures"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Soumya Dutta",
+     "0.3810887634754181",
+     "Faculty"
+    ],
+    [
+     "Hamim Zafar",
+     "0.31599879264831543",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.24431577324867249",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Soumya Dutta",
+     "0.3810887634754181",
+     "Faculty"
+    ],
+    [
+     "Hamim Zafar",
+     "0.31599879264831543",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 27": {
+  "elements": [
+   [
+    "understanding why some problems need enormous amounts of computation",
+    [
+     "amounts of computation",
+     "problems need enormous",
+     "enormous amounts",
+     "understanding",
+     "computation",
+     "problems",
+     "enormous",
+     "amounts"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Nitin Saxena",
+     "0.45186349749565125",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.4450894892215729",
+     "Faculty"
+    ],
+    [
+     "Rajat Mittal",
+     "0.4299459457397461",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Nitin Saxena",
+     "0.45186349749565125",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.4450894892215729",
+     "Faculty"
+    ],
+    [
+     "Rajat Mittal",
+     "0.4299459457397461",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 28": {
+  "elements": [
+   [
+    "developing new drugs to treat heart disease",
+    [
+     "treat heart disease",
+     "developing new drugs",
+     "heart disease",
+     "drugs to treat",
+     "treat heart",
+     "developing",
+     "disease",
+     "drugs"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amey Karkare",
+     "0.08142361044883728",
+     "Faculty"
+    ],
+    [
+     "Subhajit Roy",
+     "0.0754338800907135",
+     "Faculty"
+    ],
+    [
+     "Amitangshu Pal",
+     "0.05785364657640457",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 29": {
+  "elements": [
+   [
+    "corporate tax law and accounting rules",
+    [
+     "corporate tax law",
+     "corporate tax",
+     "accounting rules",
+     "tax law",
+     "law and accounting",
+     "corporate",
+     "rules",
+     "tax"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Anil Seth",
+     "0.11918488144874573",
+     "Faculty"
+    ],
+    [
+     "Gunjan Kumar",
+     "0.11555701494216919",
+     "Faculty"
+    ],
+    [
+     "Mainak Chaudhuri",
+     "0.10975399613380432",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_semantic | backend/data/search_holdout.json | 30": {
+  "elements": [
+   [
+    "aerodynamics of wind turbine blades",
+    [
+     "wind turbine blades",
+     "aerodynamics of wind",
+     "turbine blades",
+     "wind turbine",
+     "aerodynamics",
+     "blades",
+     "wind",
+     "turbine"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Debadatta Mishra",
+     "0.16402365267276764",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.12591122090816498",
+     "Faculty"
+    ],
+    [
+     "Nitin Saxena",
+     "0.12458015978336334",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 1": {
+  "elements": [
+   [
+    "post quantum cryptography",
+    [
+     "post quantum cryptography",
+     "post quantum",
+     "quantum cryptography",
+     "post",
+     "cryptography",
+     "quantum"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Anshu Yadav",
+     "0.8385030627250671",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.8153175711631775",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.8141113519668579",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Anshu Yadav",
+     "0.8385030627250671",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.8153175711631775",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.8141113519668579",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 2": {
+  "elements": [
+   [
+    "joint analysis of confidential records without disclosure",
+    [
+     "joint analysis",
+     "records without disclosure",
+     "analysis of confidential",
+     "confidential records",
+     "joint",
+     "disclosure",
+     "analysis",
+     "confidential"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.5313226580619812",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.36070123314857483",
+     "Faculty"
+    ],
+    [
+     "Anshu Yadav",
+     "0.32824745774269104",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.5313226580619812",
+     "Faculty"
+    ],
+    [
+     "Angshuman Karmakar",
+     "0.36070123314857483",
+     "Faculty"
+    ],
+    [
+     "Anshu Yadav",
+     "0.32824745774269104",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 3": {
+  "elements": [
+   [
+    "natural language processing for Indian languages",
+    [
+     "natural language processing",
+     "processing for Indian",
+     "Indian languages",
+     "natural language",
+     "language processing",
+     "Indian",
+     "natural",
+     "processing"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Arnab Bhattacharya",
+     "0.5362006425857544",
+     "Faculty"
+    ],
+    [
+     "Pritam Choudhury",
+     "0.4460761547088623",
+     "Faculty"
+    ],
+    [
+     "Ashutosh Modi",
+     "0.44355544447898865",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Arnab Bhattacharya",
+     "0.5362006425857544",
+     "Faculty"
+    ],
+    [
+     "Pritam Choudhury",
+     "0.4460761547088623",
+     "Faculty"
+    ],
+    [
+     "Ashutosh Modi",
+     "0.44355544447898865",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 4": {
+  "elements": [
+   [
+    "trojan-resilient and tamper-proof silicon",
+    [
+     "trojan-resilient and tamper-proof",
+     "tamper-proof silicon",
+     "trojan-resilient",
+     "silicon",
+     "tamper-proof"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Urbi Chatterjee",
+     "0.6091346740722656",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.42307955026626587",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.31773173809051514",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Urbi Chatterjee",
+     "0.6091346740722656",
+     "Faculty"
+    ],
+    [
+     "Debapriya Basu Roy",
+     "0.42307955026626587",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.31773173809051514",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 5": {
+  "elements": [
+   [
+    "high performance computing for scientific workloads",
+    [
+     "high performance computing",
+     "high performance",
+     "scientific workloads",
+     "performance computing",
+     "computing for scientific",
+     "high",
+     "workloads",
+     "performance"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Preeti Malakar",
+     "0.6670704483985901",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5745034217834473",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.4815561771392822",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Preeti Malakar",
+     "0.6670704483985901",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5745034217834473",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.4815561771392822",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 6": {
+  "elements": [
+   [
+    "provably correct controllers for autonomous vehicles",
+    [
+     "provably correct controllers",
+     "provably correct",
+     "autonomous vehicles",
+     "correct controllers",
+     "controllers for autonomous",
+     "provably",
+     "vehicles",
+     "correct"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Indranil Saha",
+     "0.4942985773086548",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.313723087310791",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.27034348249435425",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Indranil Saha",
+     "0.4942985773086548",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.313723087310791",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.27034348249435425",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 7": {
+  "elements": [
+   [
+    "helping non-programmers automate spreadsheet tasks",
+    [
+     "helping non-programmers automate",
+     "automate spreadsheet tasks",
+     "non-programmers automate spreadsheet",
+     "helping non-programmers",
+     "spreadsheet tasks",
+     "non-programmers automate",
+     "automate spreadsheet",
+     "helping"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sruti Srinivasa Ragavan",
+     "0.412792444229126",
+     "Faculty"
+    ],
+    [
+     "Amey Karkare",
+     "0.27684128284454346",
+     "Faculty"
+    ],
+    [
+     "Subhajit Roy",
+     "0.27183863520622253",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sruti Srinivasa Ragavan",
+     "0.412792444229126",
+     "Faculty"
+    ],
+    [
+     "Amey Karkare",
+     "0.27684128284454346",
+     "Faculty"
+    ],
+    [
+     "Subhajit Roy",
+     "0.27183863520622253",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 8": {
+  "elements": [
+   [
+    "soil chemistry and fertiliser use on farms",
+    [
+     "soil chemistry",
+     "chemistry and fertiliser",
+     "soil",
+     "farms",
+     "chemistry",
+     "fertiliser"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.13547806441783905",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.11606254428625107",
+     "Faculty"
+    ],
+    [
+     "Debadatta Mishra",
+     "0.11031763255596161",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 9": {
+  "elements": [
+   [
+    "reinforcement learning and differential privacy",
+    [
+     "reinforcement learning",
+     "differential privacy",
+     "learning and differential",
+     "reinforcement",
+     "privacy",
+     "learning",
+     "differential"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sayak Ray Chowdhury",
+     "0.6630777716636658",
+     "Faculty"
+    ],
+    [
+     "Adithya Vadapalli",
+     "0.5275148153305054",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.3196115791797638",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sayak Ray Chowdhury",
+     "0.6630777716636658",
+     "Faculty"
+    ],
+    [
+     "Adithya Vadapalli",
+     "0.5275148153305054",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.3196115791797638",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 10": {
+  "elements": [
+   [
+    "making decisions by trial and error while keeping personal data private",
+    [
+     "personal data private",
+     "keeping personal data",
+     "making decisions",
+     "data private",
+     "decisions by trial",
+     "trial and error",
+     "error while keeping",
+     "keeping personal"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.4789419174194336",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.38169118762016296",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.25988224148750305",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Adithya Vadapalli",
+     "0.4789419174194336",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.38169118762016296",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.25988224148750305",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 11": {
+  "elements": [
+   [
+    "computational biology and bioinformatics",
+    [
+     "computational biology",
+     "biology and bioinformatics",
+     "computational",
+     "bioinformatics",
+     "biology"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Hamim Zafar",
+     "0.8767420053482056",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.4247954785823822",
+     "Faculty"
+    ],
+    [
+     "Soumya Dutta",
+     "0.4140675663948059",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Hamim Zafar",
+     "0.8767420053482056",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.4247954785823822",
+     "Faculty"
+    ],
+    [
+     "Soumya Dutta",
+     "0.4140675663948059",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 12": {
+  "elements": [
+   [
+    "analysing genetic data with statistical models",
+    [
+     "analysing genetic data",
+     "analysing genetic",
+     "statistical models",
+     "genetic data",
+     "data with statistical",
+     "analysing",
+     "models",
+     "genetic"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Hamim Zafar",
+     "0.36465007066726685",
+     "Faculty"
+    ],
+    [
+     "Piyush Rai",
+     "0.3138963580131531",
+     "Faculty"
+    ],
+    [
+     "Gunjan Kumar",
+     "0.28558915853500366",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Hamim Zafar",
+     "0.36465007066726685",
+     "Faculty"
+    ],
+    [
+     "Piyush Rai",
+     "0.3138963580131531",
+     "Faculty"
+    ],
+    [
+     "Gunjan Kumar",
+     "0.28558915853500366",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 13": {
+  "elements": [
+   [
+    "game theory and temporal logics",
+    [
+     "game theory",
+     "temporal logics",
+     "theory and temporal",
+     "game",
+     "logics",
+     "theory",
+     "temporal"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sunil Simon",
+     "0.844339907169342",
+     "Faculty"
+    ],
+    [
+     "Anil Seth",
+     "0.4809480905532837",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.3553345203399658",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sunil Simon",
+     "0.844339907169342",
+     "Faculty"
+    ],
+    [
+     "Anil Seth",
+     "0.4809480905532837",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.3553345203399658",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 14": {
+  "elements": [
+   [
+    "reasoning about the strategic behaviour of independent agents",
+    [
+     "independent agents",
+     "strategic behaviour",
+     "behaviour of independent",
+     "reasoning",
+     "agents",
+     "strategic",
+     "behaviour",
+     "independent"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sunil Simon",
+     "0.4666355848312378",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.3440350294113159",
+     "Faculty"
+    ],
+    [
+     "Indranil Saha",
+     "0.2169828563928604",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Sunil Simon",
+     "0.4666355848312378",
+     "Faculty"
+    ],
+    [
+     "Sayak Ray Chowdhury",
+     "0.3440350294113159",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 15": {
+  "elements": [
+   [
+    "graph algorithms and dynamic algorithms",
+    [
+     "graph algorithms",
+     "dynamic algorithms",
+     "graph",
+     "algorithms and dynamic",
+     "algorithms",
+     "dynamic"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Surender Baswana",
+     "0.8773114681243896",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.5714604258537292",
+     "Faculty"
+    ],
+    [
+     "Raghunath Tewari",
+     "0.510567843914032",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Surender Baswana",
+     "0.8773114681243896",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.5714604258537292",
+     "Faculty"
+    ],
+    [
+     "Raghunath Tewari",
+     "0.510567843914032",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 16": {
+  "elements": [
+   [
+    "efficient methods for network problems that keep changing over time",
+    [
+     "efficient methods",
+     "changing over time",
+     "methods for network",
+     "network problems",
+     "efficient",
+     "time",
+     "methods",
+     "network"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Surender Baswana",
+     "0.444444477558136",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.3353028893470764",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.3266315460205078",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Surender Baswana",
+     "0.444444477558136",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.3353028893470764",
+     "Faculty"
+    ],
+    [
+     "Sunil Simon",
+     "0.3266315460205078",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 17": {
+  "elements": [
+   [
+    "tracking air pollution with low-cost sensors",
+    [
+     "tracking air pollution",
+     "tracking air",
+     "low-cost sensors",
+     "air pollution",
+     "pollution with low-cost",
+     "tracking",
+     "sensors",
+     "air"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.2908821105957031",
+     "Faculty"
+    ],
+    [
+     "Purushottam Kar",
+     "0.2667534351348877",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.26278406381607056",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.2908821105957031",
+     "Faculty"
+    ],
+    [
+     "Purushottam Kar",
+     "0.2667534351348877",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.26278406381607056",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 18": {
+  "elements": [
+   [
+    "how processors store and fetch data faster",
+    [
+     "fetch data faster",
+     "data faster",
+     "processors store",
+     "store and fetch",
+     "fetch data",
+     "faster",
+     "processors",
+     "store"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Mainak Chaudhuri",
+     "0.5498687624931335",
+     "Faculty"
+    ],
+    [
+     "Preeti Malakar",
+     "0.41742873191833496",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.37299710512161255",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Mainak Chaudhuri",
+     "0.5498687624931335",
+     "Faculty"
+    ],
+    [
+     "Preeti Malakar",
+     "0.41742873191833496",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.37299710512161255",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 19": {
+  "elements": [
+   [
+    "medieval poetry analysis",
+    [
+     "medieval poetry analysis",
+     "medieval poetry",
+     "poetry analysis",
+     "medieval",
+     "analysis",
+     "poetry"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Sumit Ganguly",
+     "0.23213991522789001",
+     "Faculty"
+    ],
+    [
+     "Surender Baswana",
+     "0.18960770964622498",
+     "Faculty"
+    ],
+    [
+     "Arnab Bhattacharya",
+     "0.18794262409210205",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_enriched | backend/data/search_tests.json | 20": {
+  "elements": [
+   [
+    "ancient Roman architecture and urban planning",
+    [
+     "ancient Roman architecture",
+     "ancient Roman",
+     "Roman architecture",
+     "urban planning",
+     "architecture and urban",
+     "Roman",
+     "ancient",
+     "planning"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.2499346286058426",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.22990857064723969",
+     "Faculty"
+    ],
+    [
+     "Indranil Saha",
+     "0.21056361496448517",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 21": {
+  "elements": [
+   [
+    "compilers and static program analysis",
+    [
+     "static program analysis",
+     "compilers and static",
+     "program analysis",
+     "static program",
+     "compilers",
+     "analysis",
+     "static",
+     "program"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amey Karkare",
+     "0.6321786046028137",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5886129140853882",
+     "Faculty"
+    ],
+    [
+     "Pritam Choudhury",
+     "0.39564839005470276",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Amey Karkare",
+     "0.6321786046028137",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.5886129140853882",
+     "Faculty"
+    ],
+    [
+     "Pritam Choudhury",
+     "0.39564839005470276",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 22": {
+  "elements": [
+   [
+    "making chatbots follow human values",
+    [
+     "making chatbots follow",
+     "chatbots follow human",
+     "making chatbots",
+     "chatbots follow",
+     "follow human",
+     "making",
+     "chatbots",
+     "follow"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Ashutosh Modi",
+     "0.3491554856300354",
+     "Faculty"
+    ],
+    [
+     "Nisheeth Srivastava",
+     "0.2783105969429016",
+     "Faculty"
+    ],
+    [
+     "Sruti Srinivasa Ragavan",
+     "0.2697734534740448",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Ashutosh Modi",
+     "0.3491554856300354",
+     "Faculty"
+    ],
+    [
+     "Nisheeth Srivastava",
+     "0.2783105969429016",
+     "Faculty"
+    ],
+    [
+     "Sruti Srinivasa Ragavan",
+     "0.2697734534740448",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 23": {
+  "elements": [
+   [
+    "proving mathematically that software has no bugs",
+    [
+     "proving mathematically",
+     "mathematically that software",
+     "proving",
+     "bugs",
+     "mathematically",
+     "software"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Subhajit Roy",
+     "0.36746877431869507",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.35300958156585693",
+     "Faculty"
+    ],
+    [
+     "Urbi Chatterjee",
+     "0.34906673431396484",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Subhajit Roy",
+     "0.36746877431869507",
+     "Faculty"
+    ],
+    [
+     "Satyadev Nandakumar",
+     "0.35300958156585693",
+     "Faculty"
+    ],
+    [
+     "Urbi Chatterjee",
+     "0.34906673431396484",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 24": {
+  "elements": [
+   [
+    "running many virtual computers on a single machine",
+    [
+     "running many virtual",
+     "single machine",
+     "virtual computers",
+     "running",
+     "machine",
+     "virtual",
+     "computers",
+     "single"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Debadatta Mishra",
+     "0.5164132714271545",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.30978044867515564",
+     "Faculty"
+    ],
+    [
+     "Preeti Malakar",
+     "0.2862159311771393",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Debadatta Mishra",
+     "0.5164132714271545",
+     "Faculty"
+    ],
+    [
+     "Rajat Moona",
+     "0.30978044867515564",
+     "Faculty"
+    ],
+    [
+     "Preeti Malakar",
+     "0.2862159311771393",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 25": {
+  "elements": [
+   [
+    "connecting everyday objects in a city with low-power wireless links",
+    [
+     "connecting everyday objects",
+     "low-power wireless links",
+     "connecting everyday",
+     "wireless links",
+     "everyday objects",
+     "city with low-power",
+     "low-power wireless",
+     "connecting"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.3647650480270386",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.2657245993614197",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.2046847641468048",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Amitangshu Pal",
+     "0.3647650480270386",
+     "Faculty"
+    ],
+    [
+     "Priyanka Bagade",
+     "0.2657245993614197",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 26": {
+  "elements": [
+   [
+    "showing large scientific datasets as pictures",
+    [
+     "showing large scientific",
+     "large scientific datasets",
+     "showing large",
+     "datasets as pictures",
+     "large scientific",
+     "scientific datasets",
+     "showing",
+     "pictures"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Soumya Dutta",
+     "0.430162250995636",
+     "Faculty"
+    ],
+    [
+     "Hamim Zafar",
+     "0.32047802209854126",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.2511824667453766",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Soumya Dutta",
+     "0.430162250995636",
+     "Faculty"
+    ],
+    [
+     "Hamim Zafar",
+     "0.32047802209854126",
+     "Faculty"
+    ],
+    [
+     "Sumit Ganguly",
+     "0.2511824667453766",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 27": {
+  "elements": [
+   [
+    "understanding why some problems need enormous amounts of computation",
+    [
+     "amounts of computation",
+     "problems need enormous",
+     "enormous amounts",
+     "understanding",
+     "computation",
+     "problems",
+     "enormous",
+     "amounts"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Nitin Saxena",
+     "0.46173131465911865",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.4555973410606384",
+     "Faculty"
+    ],
+    [
+     "Rajat Mittal",
+     "0.4548744559288025",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   [
+    [
+     "Nitin Saxena",
+     "0.46173131465911865",
+     "Faculty"
+    ],
+    [
+     "Swarnendu Biswas",
+     "0.4555973410606384",
+     "Faculty"
+    ],
+    [
+     "Rajat Mittal",
+     "0.4548744559288025",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_0.25": "1.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 28": {
+  "elements": [
+   [
+    "developing new drugs to treat heart disease",
+    [
+     "treat heart disease",
+     "developing new drugs",
+     "heart disease",
+     "drugs to treat",
+     "treat heart",
+     "developing",
+     "disease",
+     "drugs"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Amey Karkare",
+     "0.07795648276805878",
+     "Faculty"
+    ],
+    [
+     "Subhajit Roy",
+     "0.07238609343767166",
+     "Faculty"
+    ],
+    [
+     "Hamim Zafar",
+     "0.054518237709999084",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 29": {
+  "elements": [
+   [
+    "corporate tax law and accounting rules",
+    [
+     "corporate tax law",
+     "corporate tax",
+     "accounting rules",
+     "tax law",
+     "law and accounting",
+     "corporate",
+     "rules",
+     "tax"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Gunjan Kumar",
+     "0.11949429661035538",
+     "Faculty"
+    ],
+    [
+     "Anil Seth",
+     "0.11918488144874573",
+     "Faculty"
+    ],
+    [
+     "Mainak Chaudhuri",
+     "0.11236784607172012",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ },
+ "backend/data_enriched | backend/data/search_holdout.json | 30": {
+  "elements": [
+   [
+    "aerodynamics of wind turbine blades",
+    [
+     "wind turbine blades",
+     "aerodynamics of wind",
+     "turbine blades",
+     "wind turbine",
+     "aerodynamics",
+     "blades",
+     "wind",
+     "turbine"
+    ]
+   ]
+  ],
+  "-1.0": [
+   [
+    [
+     "Debadatta Mishra",
+     "0.16151762008666992",
+     "Faculty"
+    ],
+    [
+     "Nitin Saxena",
+     "0.12976998090744019",
+     "Faculty"
+    ],
+    [
+     "Sanjeev Saxena",
+     "0.12148337066173553",
+     "Faculty"
+    ]
+   ]
+  ],
+  "coverage_-1.0": "1.0",
+  "0.25": [
+   []
+  ],
+  "coverage_0.25": "0.0"
+ }
+}

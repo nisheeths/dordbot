@@ -1,0 +1,25 @@
+{
+  "note": "Answer key written BEFORE looking at any results. 'expected' lists the people who would be a correct first answer, chosen from their skill lists. Kinds: 'same words' reuses words from the skill lists, 'different words' means the same thing in other words, 'nobody' should give no match. Ask the professor to check this file before quoting any numbers.",
+  "tests": [
+    {"id": 1,  "kind": "same words",      "query": "post quantum cryptography", "expected": ["Anshu Yadav", "Angshuman Karmakar", "Debapriya Basu Roy"]},
+    {"id": 2,  "kind": "different words", "query": "joint analysis of confidential records without disclosure", "expected": ["Adithya Vadapalli"]},
+    {"id": 3,  "kind": "same words",      "query": "natural language processing for Indian languages", "expected": ["Ashutosh Modi", "Arnab Bhattacharya"]},
+    {"id": 4,  "kind": "different words", "query": "trojan-resilient and tamper-proof silicon", "expected": ["Urbi Chatterjee", "Debapriya Basu Roy"]},
+    {"id": 5,  "kind": "same words",      "query": "high performance computing for scientific workloads", "expected": ["Preeti Malakar", "Swarnendu Biswas"]},
+    {"id": 6,  "kind": "different words", "query": "provably correct controllers for autonomous vehicles", "expected": ["Indranil Saha"]},
+    {"id": 7,  "kind": "different words", "query": "helping non-programmers automate spreadsheet tasks", "expected": ["Sruti Srinivasa Ragavan"]},
+    {"id": 8,  "kind": "nobody",          "query": "soil chemistry and fertiliser use on farms", "expected": []},
+    {"id": 9,  "kind": "same words",      "query": "reinforcement learning and differential privacy", "expected": ["Sayak Ray Chowdhury"]},
+    {"id": 10, "kind": "different words", "query": "making decisions by trial and error while keeping personal data private", "expected": ["Sayak Ray Chowdhury"]},
+    {"id": 11, "kind": "same words",      "query": "computational biology and bioinformatics", "expected": ["Hamim Zafar"]},
+    {"id": 12, "kind": "different words", "query": "analysing genetic data with statistical models", "expected": ["Hamim Zafar"]},
+    {"id": 13, "kind": "same words",      "query": "game theory and temporal logics", "expected": ["Sunil Simon"]},
+    {"id": 14, "kind": "different words", "query": "reasoning about the strategic behaviour of independent agents", "expected": ["Sunil Simon"]},
+    {"id": 15, "kind": "same words",      "query": "graph algorithms and dynamic algorithms", "expected": ["Surender Baswana"]},
+    {"id": 16, "kind": "different words", "query": "efficient methods for network problems that keep changing over time", "expected": ["Surender Baswana"]},
+    {"id": 17, "kind": "different words", "query": "tracking air pollution with low-cost sensors", "expected": ["Purushottam Kar", "Priyanka Bagade"]},
+    {"id": 18, "kind": "different words", "query": "how processors store and fetch data faster", "expected": ["Mainak Chaudhuri"]},
+    {"id": 19, "kind": "nobody",          "query": "medieval poetry analysis", "expected": []},
+    {"id": 20, "kind": "nobody",          "query": "ancient Roman architecture and urban planning", "expected": []}
+  ]
+}

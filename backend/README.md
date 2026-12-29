@@ -46,3 +46,23 @@ PY
 - Place your real employees dataset as JSON at `backend/data/employees.json` with fields: `id`, `name`, `role`, `skills_text`, optional `track_record`.
 - Re‑run the ingest script whenever employees change.
 - If `faiss-cpu` install fails, try pinning `faiss-cpu==1.8.0.post1` (already pinned via range) or ensure compatible Python/GLIBC.
+
+## Meaning (semantic) search
+
+The app can match a CfP to people by meaning, not only by shared words. It uses the free
+pre-trained model `sentence-transformers/all-MiniLM-L6-v2` (downloaded from Hugging Face on
+first use, about 90 MB, so the first run needs internet).
+
+Build the meaning index from the cleaned profiles:
+
+    .venv/bin/python -m backend.scripts.ingest_employees --src backend/data/employees.clean.json --out backend/data_semantic --embedder semantic
+
+The app uses `backend/data_semantic` automatically when it exists. To use another index:
+`DORDBOT_INDEX_DIR=backend/data_clean_tfidf uvicorn backend.main:app --reload`.
+Each index folder has an `embedder.json` label saying which model built it, and the app loads that same model.
+
+Score the search against the answer keys (`backend/data/search_tests.json` and `search_holdout.json`):
+
+    .venv/bin/python -m backend.scripts.evaluate_search --data-dir backend/data_semantic
+
+A match below `min_similarity` (default 0.25) is dropped, so a CfP nobody fits gets "No strong match found".

@@ -1,0 +1,87 @@
+{
+  "note": "Held-back tests. Written after the cutoff question came up and BEFORE running them on any search. Do not tune the search against these.",
+  "tests": [
+    {
+      "id": 21,
+      "kind": "same words",
+      "query": "compilers and static program analysis",
+      "expected": [
+        "Amey Karkare",
+        "Swarnendu Biswas",
+        "Pritam Choudhury"
+      ]
+    },
+    {
+      "id": 22,
+      "kind": "different words",
+      "query": "making chatbots follow human values",
+      "expected": [
+        "Sayak Ray Chowdhury"
+      ]
+    },
+    {
+      "id": 23,
+      "kind": "different words",
+      "query": "proving mathematically that software has no bugs",
+      "expected": [
+        "Pritam Choudhury",
+        "Subhajit Roy",
+        "Indranil Saha"
+      ]
+    },
+    {
+      "id": 24,
+      "kind": "different words",
+      "query": "running many virtual computers on a single machine",
+      "expected": [
+        "Debadatta Mishra"
+      ]
+    },
+    {
+      "id": 25,
+      "kind": "different words",
+      "query": "connecting everyday objects in a city with low-power wireless links",
+      "expected": [
+        "Amitangshu Pal",
+        "Priyanka Bagade"
+      ]
+    },
+    {
+      "id": 26,
+      "kind": "different words",
+      "query": "showing large scientific datasets as pictures",
+      "expected": [
+        "Soumya Dutta"
+      ]
+    },
+    {
+      "id": 27,
+      "kind": "different words",
+      "query": "understanding why some problems need enormous amounts of computation",
+      "expected": [
+        "Nitin Saxena",
+        "Raghunath Tewari",
+        "Rajat Mittal",
+        "Manindra Agrawal"
+      ]
+    },
+    {
+      "id": 28,
+      "kind": "nobody",
+      "query": "developing new drugs to treat heart disease",
+      "expected": []
+    },
+    {
+      "id": 29,
+      "kind": "nobody",
+      "query": "corporate tax law and accounting rules",
+      "expected": []
+    },
+    {
+      "id": 30,
+      "kind": "nobody",
+      "query": "aerodynamics of wind turbine blades",
+      "expected": []
+    }
+  ]
+}

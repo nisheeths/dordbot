@@ -1,0 +1,298 @@
+[
+  {
+    "id": "adithya-vadapalli",
+    "name": "Adithya Vadapalli",
+    "role": "Faculty",
+    "skills_text": "private information retrieval; secure multiparty computation; applied cryptography",
+    "scholar_id": null,
+    "homepage": "https://avadapal.github.io/"
+  },
+  {
+    "id": "amey-karkare",
+    "name": "Amey Karkare",
+    "role": "Faculty",
+    "skills_text": "program analysis; code optimization; functional programming; programming languages; compilers",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/karkare/"
+  },
+  {
+    "id": "amitangshu-pal",
+    "name": "Amitangshu Pal",
+    "role": "Faculty",
+    "skills_text": "building iot solutions; sensor networks; smart cities; internet of things; wireless",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/amitangshu/"
+  },
+  {
+    "id": "angshuman-karmakar",
+    "name": "Angshuman Karmakar",
+    "role": "Faculty",
+    "skills_text": "post quantum cryptography; side-channel attacks; cryptology; computation on encrypted data",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/angshuman/"
+  },
+  {
+    "id": "anil-seth",
+    "name": "Anil Seth",
+    "role": "Faculty",
+    "skills_text": "theoretical computer science; logic in computer science",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/seth/"
+  },
+  {
+    "id": "anshu-yadav",
+    "name": "Anshu Yadav",
+    "role": "Faculty",
+    "skills_text": "post quantum cryptography; theoretical cryptography; constructions of advanced cryptographic primitives",
+    "scholar_id": null,
+    "homepage": "https://yadav-anshu.github.io/index.html"
+  },
+  {
+    "id": "arnab-bhattacharya",
+    "name": "Arnab Bhattacharya",
+    "role": "Faculty",
+    "skills_text": "natural language processing; data mining; information retrieval; artificial intelligence; databases",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/arnabb/"
+  },
+  {
+    "id": "ashutosh-modi",
+    "name": "Ashutosh Modi",
+    "role": "Faculty",
+    "skills_text": "natural language processing; machine learning; affective computing",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/ashutoshm/"
+  },
+  {
+    "id": "debadatta-mishra",
+    "name": "Debadatta Mishra",
+    "role": "Faculty",
+    "skills_text": "operating systems; computer networks; cloud computing; virtualization",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/deba/"
+  },
+  {
+    "id": "debapriya-basu-roy",
+    "name": "Debapriya Basu Roy",
+    "role": "Faculty",
+    "skills_text": "post quantum cryptography; hardware security; vlsi for cryptography",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/dbroy/"
+  },
+  {
+    "id": "gunjan-kumar",
+    "name": "Gunjan Kumar",
+    "role": "Faculty",
+    "skills_text": "statistical learning theory; sublinear algorithms; approximation algorithms; information theory",
+    "scholar_id": null,
+    "homepage": "https://sites.google.com/view/gunjankumar"
+  },
+  {
+    "id": "hamim-zafar",
+    "name": "Hamim Zafar",
+    "role": "Faculty",
+    "skills_text": "computational biology; machine learning; bioinformatics",
+    "scholar_id": null,
+    "homepage": "https://sites.google.com/view/cosmiclab-iitk/home"
+  },
+  {
+    "id": "indranil-saha",
+    "name": "Indranil Saha",
+    "role": "Faculty",
+    "skills_text": "formal methods; cyberphysical systems; robotics",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/isaha/"
+  },
+  {
+    "id": "mainak-chaudhuri",
+    "name": "Mainak Chaudhuri",
+    "role": "Faculty",
+    "skills_text": "computer hardware; computer architecture; cache and memory architectures; dram caches; last-level caches",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/mainakc/"
+  },
+  {
+    "id": "manindra-agrawal",
+    "name": "Manindra Agrawal",
+    "role": "Faculty",
+    "skills_text": "theoretical computer science; complexity theory; security; algorithms",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/manindra/"
+  },
+  {
+    "id": "nisheeth-srivastava",
+    "name": "Nisheeth Srivastava",
+    "role": "Faculty",
+    "skills_text": "computational cognitive science; computational social science; human factors",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/nsrivast/"
+  },
+  {
+    "id": "nitin-saxena",
+    "name": "Nitin Saxena",
+    "role": "Faculty",
+    "skills_text": "computational complexity theory; theoretical computer science; algebraic geometry",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/nitin/"
+  },
+  {
+    "id": "piyush-rai",
+    "name": "Piyush Rai",
+    "role": "Faculty",
+    "skills_text": "bayesian statistics; artificial intelligence; probabilistic generative models; optimization/inference algorithms; machine learning in resource-constrained settings",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/piyush/"
+  },
+  {
+    "id": "preeti-malakar",
+    "name": "Preeti Malakar",
+    "role": "Faculty",
+    "skills_text": "high performance computing; scalable parallel communication; workflow optimization",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/pmalakar/"
+  },
+  {
+    "id": "pritam-choudhury",
+    "name": "Pritam Choudhury",
+    "role": "Faculty",
+    "skills_text": "indian knowledge traditions; programming languages; type theory; static analyses; language-based security; formal verification; formal methods",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/pritam/"
+  },
+  {
+    "id": "priyanka-bagade",
+    "name": "Priyanka Bagade",
+    "role": "Faculty",
+    "skills_text": "mobile computing; deep learning; internet of things; sensors",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/pbagade/"
+  },
+  {
+    "id": "purushottam-kar",
+    "name": "Purushottam Kar",
+    "role": "Faculty",
+    "skills_text": "online optimization; stochastic optimization; non-convex optimization; statistical learning theory; high dimensional statistics; extreme multi-label learning; automated program repair; air-quality monitoring",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/purushot/"
+  },
+  {
+    "id": "raghunath-tewari",
+    "name": "Raghunath Tewari",
+    "role": "Faculty",
+    "skills_text": "theoretical computer science; computational complexity theory; graph theory; computational geometry",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/rtewari/"
+  },
+  {
+    "id": "rajat-mittal",
+    "name": "Rajat Mittal",
+    "role": "Faculty",
+    "skills_text": "computational complexity; semidefinite programming; quantum computing",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/rmittal/"
+  },
+  {
+    "id": "rajat-moona",
+    "name": "Rajat Moona",
+    "role": "Faculty",
+    "skills_text": "embedded computing; vlsi design; computer hardware; operating systems; vlsi testing",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/moona/"
+  },
+  {
+    "id": "sanjeev-saxena",
+    "name": "Sanjeev Saxena",
+    "role": "Faculty",
+    "skills_text": "parallel processing; data structures; graph theory; computational geometry; vlsi; algorithms; heuristics",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/ssax/"
+  },
+  {
+    "id": "satyadev-nandakumar",
+    "name": "Satyadev Nandakumar",
+    "role": "Faculty",
+    "skills_text": "theoretical computer science; algorithmic information theory; computable analysis",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/satyadev/"
+  },
+  {
+    "id": "sayak-ray-chowdhury",
+    "name": "Sayak Ray Chowdhury",
+    "role": "Faculty",
+    "skills_text": "language model alignment; reinforcement learning; differential privacy; multi-armed bandits",
+    "scholar_id": null,
+    "homepage": "https://sites.google.com/view/sayakraychowdhury/home"
+  },
+  {
+    "id": "soumya-dutta",
+    "name": "Soumya Dutta",
+    "role": "Faculty",
+    "skills_text": "machine learning; visual computing; data science; data visualization; big data",
+    "scholar_id": null,
+    "homepage": "https://soumyadutta-cse.github.io/"
+  },
+  {
+    "id": "sruti-srinivasa-ragavan",
+    "name": "Sruti Srinivasa Ragavan",
+    "role": "Faculty",
+    "skills_text": "software engineering; end-user programming; human-computer interaction",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/srutis/"
+  },
+  {
+    "id": "subhajit-roy",
+    "name": "Subhajit Roy",
+    "role": "Faculty",
+    "skills_text": "formal methods; artificial intelligence; software engineering; machine learning; programming languages",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/subhajit/"
+  },
+  {
+    "id": "sumit-ganguly",
+    "name": "Sumit Ganguly",
+    "role": "Faculty",
+    "skills_text": "data streaming; databases; algorithms",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/sganguly/"
+  },
+  {
+    "id": "sunil-simon",
+    "name": "Sunil Simon",
+    "role": "Faculty",
+    "skills_text": "game theory; distributed systems; temporal logics; verification",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/simon/"
+  },
+  {
+    "id": "surender-baswana",
+    "name": "Surender Baswana",
+    "role": "Faculty",
+    "skills_text": "graph algorithms; dynamic algorithms; randomized algorithms",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/sbaswana/"
+  },
+  {
+    "id": "sutanu-gayen",
+    "name": "Sutanu Gayen",
+    "role": "Faculty",
+    "skills_text": "probabilistic algorithms; foundations of machine learning; theory of machine learning; theoretical computer science; databases and data streaming",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/sutanu/"
+  },
+  {
+    "id": "swarnendu-biswas",
+    "name": "Swarnendu Biswas",
+    "role": "Faculty",
+    "skills_text": "high performance computing; programming languages; program analysis; software systems; compilers",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/swarnendu/"
+  },
+  {
+    "id": "urbi-chatterjee",
+    "name": "Urbi Chatterjee",
+    "role": "Faculty",
+    "skills_text": "physically unclonable functions; hardware security; hardware reliability",
+    "scholar_id": null,
+    "homepage": "https://www.cse.iitk.ac.in/users/urbic/"
+  }
+]

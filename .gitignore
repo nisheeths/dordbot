@@ -1,0 +1,17 @@
+# local environment and caches
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+
+# our safety copy of the original code, and a scratch index used only for comparing
+_backup_original/
+backend/data_clean_tfidf/
+
+# PDFs the app has read
+backend/data/cfp_cache/
+
+# downloaded CfP PDFs and splitter review dumps (see real_cfps/SOURCES.md)
+real_cfps/*.pdf
+splitter_v2/review/

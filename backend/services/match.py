@@ -2,6 +2,7 @@ from typing import List, Dict, Any
 import numpy as np
 from ..models.schemas import RecommendRequest, RecommendResponse, Assignment, Candidate, WorkElement
 from .decompose import decompose_cfp
+from .embed import SemanticEmbedder
 from .score import team_confidence
 
 
@@ -13,6 +14,15 @@ def _iterative_refine(elements: List[WorkElement], sims: np.ndarray, idxs: np.nd
     return gaps
 
 
+def _query_text(element: WorkElement, embedder) -> str:
+    """The text we turn into numbers for one work element."""
+    if isinstance(embedder, SemanticEmbedder):
+        # The meaning model works best on the plain sentence. Repeating keyphrases
+        # in front only helps a word counter, and can pull in the wrong person.
+        return element.text
+    return (" ".join(element.keyphrases) + " " + element.text).strip()
+
+
 def recommend_team(req: RecommendRequest, store, embedder) -> RecommendResponse:
     elements: List[WorkElement] = req.cfp_elements or []
     if not elements:
@@ -20,7 +30,7 @@ def recommend_team(req: RecommendRequest, store, embedder) -> RecommendResponse:
             return RecommendResponse(assignments=[], coverage_score=0.0, confidence_score=0.0, gaps=[])
         elements = decompose_cfp(req.text)
 
-    texts = [(" ".join(e.keyphrases) + " " + e.text).strip() for e in elements]
+    texts = [_query_text(e, embedder) for e in elements]
     queries = embedder.encode(texts)
 
     sims, idxs = store.search(queries, req.top_k)
@@ -35,6 +45,9 @@ def recommend_team(req: RecommendRequest, store, embedder) -> RecommendResponse:
                 j = int(idxs[i, rank]) if idxs[i, rank] >= 0 else -1
                 if j < 0 or j not in id_lookup:
                     continue
+                similarity = float(sims[i, rank]) if sims.size > 0 else 0.0
+                if similarity < req.min_similarity:
+                    continue  # below the cutoff: not a real match, so do not list this person
                 meta = id_lookup[j]
                 emp_id = meta.get("id") or str(j)
                 meta_by_empid[emp_id] = meta
@@ -42,11 +55,11 @@ def recommend_team(req: RecommendRequest, store, embedder) -> RecommendResponse:
                     Candidate(
                         employee_id=emp_id,
                         name=meta.get("name") or "Unknown",
-                        similarity=float(sims[i, rank]) if sims.size > 0 else 0.0,
+                        similarity=similarity,
                         rationale=meta.get("role"),
                     )
                 )
-        assignments.append(Assignment(work_element_id=el.id, candidates=candidates))
+        assignments.append(Assignment(work_element_id=el.id, text=el.text, candidates=candidates))
 
     gaps_idx = _iterative_refine(elements, sims, idxs, req.min_similarity)
     gaps = [elements[g].text[:160] for g in gaps_idx]

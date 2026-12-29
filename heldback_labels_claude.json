@@ -1,0 +1,16 @@
+{
+ "_note": "Labels for HELD-BACK documents, written by Claude (not by Rehan) on 2026-12-29, on the ORIGINAL splitter's elements, before looking at the new splitter's output for these documents. 'y' = contains a real research topic (a mixed piece that contains one counts as y, as in Rehan's labels for 05 #5). 'topic_units' = the sentences that state what research is wanted; a unit counts as found when most of it sits inside the first ~1,000 characters of one element (the part the meaning model reads). PDFs not listed here have no labels and are only reviewed by hand.",
+ "03_IndiaAI_StressTesting_EoI.pdf": {
+  "labels": ["y", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n", "n"],
+  "topic_units": [
+   "This theme seeks practical tools and test harnesses, such as simulation environments and stress-evaluation metrics, to demonstrate and improve the resilience of AI systems under stress.",
+   "Data & Model Behaviour: robustness to distributional shift, multilingual/code-mixed inputs, noise/occlusion in images or audio, and known manipulation attempts (e.g., prompt injection for LLMs).",
+   "System & Operations: resilience under traffic surges, degraded dependencies (API/model unavailable), edge constraints (compute, power, connectivity), and controlled fault injection.",
+   "Safety & Fairness: detection and measurement of harmful or non-compliant outputs; subgroup performance under shift (e.g., smaller language communities); clear worst-case reporting.",
+   "Security & Privacy: probes for data leakage, model extraction, and other misuse vectors relevant to AI systems."
+  ]
+ },
+ "demo_cfp.pdf": {
+  "labels": ["y", "y", "y", "y", "y"]
+ }
+}

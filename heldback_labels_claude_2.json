@@ -1,0 +1,69 @@
+{
+ "_about": "Labels by Claude (an LLM), written on 2026-12-29 from the raw PDF text BEFORE any output of the new meaning-based splitter existed for these PDFs. Not reviewed by faculty. A kept piece counts as a real topic if it contains one of the snippets (case/whitespace-insensitive). Everything else is junk.",
+ "07_AIJ_Funding_Call_2026.pdf": {
+  "note": "Funds conferences/travel/web sites, names no research topic. Expected: 0 real topics, so every kept piece is junk.",
+  "snippets": []
+ },
+ "08_TAMU_RAISE_AI_Bridge_Seed.pdf": {
+  "note": "Only a broad theme (AI for Science and Engineering), no specific topics. Treated as 0 strict topics; borderline phrase listed separately and NOT counted.",
+  "snippets": [],
+  "borderline_not_counted": [
+   "AI for Science & Engineering"
+  ]
+ },
+ "09_NSF_20-503_AI_Research_Institutes.pdf": {
+  "note": "Six themes.",
+  "snippets": [
+   "Aspects of trustworthy AI include the following",
+   "Research at an Institute for Foundations of Machine Learning will seek general, rigorous principles",
+   "Advancing and deploying new approaches and applications of AI is a natural extension to agricultural production",
+   "The primary focus of an institute in the theme of AI-Augmented Learning",
+   "The primary focus of this theme is the development of AI advances and AI-based tools to drive molecular discovery",
+   "An AI Institute in Physics will incorporate novel techniques"
+  ]
+ },
+ "10_ECCC_Cyber_Calls_Overview.pdf": {
+  "note": "Research/technical topics only. The NCC-network topic is admin support for national centres, so it is NOT a research topic.",
+  "snippets": [
+   "Transition to post-quantum Public Key Infrastructures",
+   "strengthen the cybersecurity of hospitals and healthcare providers",
+   "Generative AI for Cybersecurity applications",
+   "Security evaluations of Post-Quantum Cryptography (PQC) primitives",
+   "Security of implementations of Post-Quantum Cryptography algorithms",
+   "Integration of Post-Quantum Cryptography (PQC) algorithms into high-level protocols"
+  ]
+ },
+ "11_FFG_AI_Ecosystems_2026.pdf": {
+  "note": "Two call topics plus the Green AI sub-topics.",
+  "snippets": [
+   "Hybrid AI is understood as the structured combination of methods of both symbolic and subsymbolic AI",
+   "The focus of the Green AI call topic lies in concepts, methods, and technologies that significantly improve the energy efficiency of AI systems",
+   "Pruning approaches",
+   "Quantisation: Reduction of the numerical precision",
+   "Data-centric AI for resource optimisation",
+   "Knowledge distillation, transfer learning, and model recycling",
+   "Neuromorphic computing"
+  ]
+ },
+ "12_Slovenia_Horizon_Cluster4_Digital_2026.pdf": {
+  "note": "Looser key: 16 call topics, identified by their topic ID. A piece counts if it contains the ID or the scope text right under it. Repeated boilerplate such as 'Which types of stakeholders are mainly addressed' is junk.",
+  "snippets": [
+   "HORIZON-CL4-2026-04-DATA-02",
+   "HORIZON-CL4-2026-04-DATA-03",
+   "HORIZON-CL4-2026-04-DATA-06",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-14",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-15",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-17",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-01",
+   "HORIZON-CL4-2026-05-DIGITAL-EMERGING-02",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-19",
+   "HORIZON-CL4-2026-05-DIGITAL-EMERGING-03",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-08",
+   "HORIZON-CL4-2026-04-DIGITAL-EMERGING-09",
+   "HORIZON-CL4-2026-DIGITAL-AI4GOOD-EMERGENCY",
+   "HORIZON-CL4-2026-DIGITAL-DT-RECONSTRUCTION",
+   "HORIZON-CL4-2026-04-HUMAN-01",
+   "HORIZON-CL4-2026-04-HUMAN-02"
+  ]
+ }
+}

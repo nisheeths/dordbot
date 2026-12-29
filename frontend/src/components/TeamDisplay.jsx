@@ -14,6 +14,11 @@ export default function TeamDisplay({ data }) {
         {assignments.map((a, idx) => (
           <li key={a.work_element_id || idx} style={{ marginBottom: 12 }}>
             <div style={{ fontSize: 14, color: '#666' }}>Work element {idx + 1}</div>
+            {a.text && (
+              <div style={{ fontWeight: 'normal', color: '#444' }}>
+                {a.text.length > 220 ? a.text.slice(0, 220) + '...' : a.text}
+              </div>
+            )}
             <div style={{ marginTop: 4 }}>
               {(a.candidates || []).slice(0,3).map(c => (
                 <div key={c.employee_id} style={{ padding: 6, border: '1px solid #ddd', borderRadius: 8, marginBottom: 6 }}>

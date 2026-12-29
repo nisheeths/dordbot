@@ -51,6 +51,7 @@ class Candidate(BaseModel):
 
 class Assignment(BaseModel):
     work_element_id: str
+    text: Optional[str] = None
     candidates: List[Candidate]
     selected_employee_id: Optional[str] = None
 

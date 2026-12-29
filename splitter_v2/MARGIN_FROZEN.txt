@@ -1,0 +1,11 @@
+MARGIN = 0.14   frozen 2026-12-29 12:45:40
+Chosen using ONLY real_cfps/01 and 05 with Rehan's labels (curve + every scored piece: margin_tuning_01_05.txt).
+At this moment the meaning filter has NOT been run on 03, demo_cfp.pdf or any other PDF.
+Rule: grid -0.30..+0.30 step 0.02; keep only margins where
+  (1) recall stays 8/8 (01) and 1/1 (05) AND no piece labelled "y" is dropped in either document
+      (this second condition was added AFTER seeing the 01/05 curve, still before any other PDF);
+  (2) among those, highest pooled precision; a tie goes to the higher (safer) margin.
+Result: +0.14 -> 01 21/57, 05 23/51, pooled 44/108 = 41%, 0 y-pieces dropped.
+Not chosen: +0.02 (pooled 36/56 = 64%, recall still 8/8 and 1/1) because it drops 1 y-piece in 01
+and 7 y-pieces in 05, 6 of them genuine policy themes.
+Warning: the closest real theme in 05 scores +0.139, just under the margin.

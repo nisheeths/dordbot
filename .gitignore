@@ -11,3 +11,7 @@ backend/data_clean_tfidf/
 
 # PDFs the app has read
 backend/data/cfp_cache/
+
+# downloaded CfP PDFs and splitter review dumps (see real_cfps/SOURCES.md)
+real_cfps/*.pdf
+splitter_v2/review/

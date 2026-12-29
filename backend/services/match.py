@@ -59,7 +59,7 @@ def recommend_team(req: RecommendRequest, store, embedder) -> RecommendResponse:
                         rationale=meta.get("role"),
                     )
                 )
-        assignments.append(Assignment(work_element_id=el.id, candidates=candidates))
+        assignments.append(Assignment(work_element_id=el.id, text=el.text, candidates=candidates))
 
     gaps_idx = _iterative_refine(elements, sims, idxs, req.min_similarity)
     gaps = [elements[g].text[:160] for g in gaps_idx]
